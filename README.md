@@ -371,7 +371,7 @@ Make sure the following tools are installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/KnowBase-AI.git
+git clone https://github.com/malaviyaparth/KnowBase-AI.git
 
 cd KnowBase-AI
 ```
